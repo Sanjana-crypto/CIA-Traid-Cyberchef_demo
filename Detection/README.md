@@ -42,6 +42,12 @@ Dec 12 10:02:40 server sshd: Accepted password for sanjana from 198.51.100.7
 
 ---
 
+## 📸 Screenshots
+
+![Detection Demo](Detection.png)
+
+---
+
 ## 📊 Output Analysis
 
 | 🌐 IP Address | 🔢 Occurrences |
