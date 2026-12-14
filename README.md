@@ -46,12 +46,10 @@ The CIA triad is a basic model for protecting information systems.
 
 ## 🧪 Demo overview
 
-| # | Demo | Concept | Tool |
+| # | Concept | Tool | Demo |
 |---|---|---|---|
-| 1 | SHA-256 hashing | Integrity | CyberChef |
-| 2 | AES encrypt / decrypt | Confidentiality | CyberChef |
-| 3 | MD5 vs bcrypt | Credential theft | CyberChef |
-| 4 | Log analysis | Detection and incident response | CyberChef |
-| - | Backups, replication, load balancing | Availability | Slides |
-
-*(Demo steps and screenshots are added below.)*
+| 1 | Integrity | CyberChef | SHA-256 hashing |
+| 2 | Confidentiality | CyberChef | AES encrypt / decrypt |
+| 3 | Credential theft | CyberChef | MD5 vs bcrypt |
+| 4 | Detection and incident response | CyberChef | Log analysis |
+| Slide | Availability | Slides | Backups, replication, load balancing |
