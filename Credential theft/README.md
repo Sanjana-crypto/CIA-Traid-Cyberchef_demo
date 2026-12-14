@@ -14,12 +14,20 @@
 
 ---
 
-| MD5 (weak) | Bcrypt (strong) |
+### Screenshots
+
+| MD5 (Weak) | Crackstation (Cracked) |
 |---|---|
-| ![MD5](screenshots/05-md5-cracked.png) | ![Bcrypt](screenshots/06-bcrypt-not-found.png) |
+| ![MD5](md5-cracked.png) | ![Crackstation](Crackstation.png) |
+
+| Bcrypt (Strong) |
+|---|
+| ![Bcrypt](bcrypt-not-found.png) |
 
 ---
 
-**Takeaways:** use bcrypt (or similar) with salt, never reuse passwords, and enable MFA.
-
----
+**Takeaways:**
+- MD5 is a weak hashing algorithm for password storage.
+- Crackstation can identify many weak, commonly used hashes.
+- Bcrypt is designed for secure password hashing.
+- Always use salted password hashing and enable MFA.
