@@ -15,11 +15,13 @@ A hash is a fixed-length **fingerprint** of data. The same data always gives the
 5. Change `85` to `95` and compare the new hash.
 
 ### Screenshots
+
 | Original data | Tampered data |
 |---|---|
-| ![Original hash](screenshots/01-sha256-original.png) | ![Tampered hash](screenshots/02-sha256-tampered.png) |
+| ![Original hash](sha256-original.png) | ![Tampered hash](sha256-tampered.png) |
 
 ### Key takeaways
+
 - One changed digit gives a completely different hash.
 - The original hash must be stored **separately and safely** (another server, audit log, backup). If it sits next to the data, an attacker can change both.
 - A hash **detects** tampering. It doesn't prevent it.
