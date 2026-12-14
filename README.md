@@ -40,7 +40,7 @@ The CIA triad is a basic model for protecting information systems.
 
 <div align="center">
 
-![CIA Triad](images/cia-triad.svg)
+![CIA Triad](cia-triad.svg)
 
 </div>
 
